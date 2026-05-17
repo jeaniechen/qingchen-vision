@@ -1,0 +1,62 @@
+/* 清橙视觉 · 设计变量 · 2026 明亮轻量风 */
+
+:root {
+  /* 背景层级 */
+  --qc-bg-canvas:    #F2F2F7;
+  --qc-bg-panel:     #FFFFFF;
+  --qc-bg-toolbar:   #F8F8FB;
+  --qc-bg-surface:   #FAFAFC;
+  --qc-bg-hover:     #F0F0F5;
+  --qc-bg-input:     #F5F5FA;
+
+  /* 文字 */
+  --qc-text-primary: #1D1D1F;
+  --qc-text-muted:   #6E6E73;
+  --qc-text-dim:     #AEAEB2;
+
+  /* 语义 */
+  --qc-accent:       #FF5E3A;
+  --qc-accent-hover: #E84A2A;
+  --qc-accent-bg:    rgba(255, 94, 58, 0.08);
+
+  /* 边框 */
+  --qc-border:       #E5E5EA;
+  --qc-border-light: #F0F0F5;
+
+  /* 圆角 */
+  --qc-radius-sm: 8px;
+  --qc-radius-md: 12px;
+  --qc-radius-lg: 16px;
+  --qc-radius-xl: 20px;
+
+  /* 阴影 */
+  --qc-shadow-card:     0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06);
+  --qc-shadow-elevated: 0 4px 16px rgba(0,0,0,0.08);
+  --qc-shadow-modal:    0 8px 32px rgba(0,0,0,0.12);
+}
+
+/* 动画 */
+@keyframes slide-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.25s ease-out;
+}
+
+/* 通用输入框样式 */
+.input {
+  width: 100%;
+  background: var(--qc-bg-input);
+  color: var(--qc-text-primary);
+  font-size: 12px;
+  border-radius: var(--qc-radius-sm);
+  padding: 6px 10px;
+  border: 1px solid var(--qc-border);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.input:focus {
+  border-color: var(--qc-accent);
+}
